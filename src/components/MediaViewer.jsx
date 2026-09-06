@@ -127,7 +127,7 @@ const MediaViewer = ({ asset, role }) => {
               onClick={() => setShowRevisionModal(true)}
               style={{ background: '#36b37e', color: 'white', border: 'none', padding: '8px 16px', borderRadius: '6px', cursor: 'pointer', fontWeight: 'bold', fontSize: '13px' }}
             >
-              🔄 Tải lên phiên bản mới (Revision)
+            Tải lên phiên bản mới...
             </button>
           )}
         </div>

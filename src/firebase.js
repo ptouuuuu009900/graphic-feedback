@@ -1,5 +1,6 @@
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
+import { getAuth } from "firebase/auth";
 
 // Thông tin kết nối lấy từ Firebase Console
 const firebaseConfig = {
@@ -14,3 +15,4 @@ const firebaseConfig = {
 // Khởi tạo ứng dụng và xuất database ra để xài
 const app = initializeApp(firebaseConfig);
 export const db = getFirestore(app);
+export const auth = getAuth(app);

@@ -214,7 +214,7 @@ const Dashboard = ({ role, onSelectAsset }) => {
                         style={{ background: '#0052cc', border: 'none', color: 'white', cursor: 'pointer', fontSize: '11px', padding: '3px 8px', borderRadius: '4px', fontWeight: 'bold' }}
                         title="Copy link"
                       >
-                      Copy link
+                      Copy Link
                       </button>
 
                       {role === 'pm' && (
